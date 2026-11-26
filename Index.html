@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <base target="_top">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Janeiro Branco | 21 dias de cuidado</title>
+  <style>
+    :root{--ink:#332747;--muted:#6c6476;--purple:#70528e;--paper:#faf7f2;--line:#e7dedf;--orange:#df8258}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--purple)}
+    .wrap{width:min(1120px,90%);margin:auto}header{padding:28px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-weight:800;letter-spacing:.06em;font-size:14px}.brand span{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.04em}.topnote{font-size:12px;color:var(--muted);text-align:right}
+    main{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;padding:56px 0}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:750;color:var(--purple);text-transform:uppercase}h1{font-size:clamp(38px,5vw,62px);line-height:1.07;letter-spacing:-.05em;font-weight:650;margin:22px 0}h1 em{font-style:normal;color:var(--purple)}.lead{max-width:470px;color:var(--muted);font-size:17px}.pill{display:inline-block;border:1px solid #ddcce5;border-radius:30px;padding:5px 13px;color:var(--purple);font-size:12px;margin-top:12px}
+    .art{height:160px;position:relative;margin:24px 0 10px;overflow:hidden}.sun{position:absolute;bottom:0;left:40px;width:150px;height:150px;border-radius:50%;background:#efbc94}.arch{position:absolute;bottom:-75px;left:155px;width:170px;height:220px;border-radius:100px 100px 0 0;background:#d6c5e0;transform:rotate(14deg)}.leaf{position:absolute;left:315px;bottom:0;width:70px;height:110px;border-radius:70px 0 70px 0;background:#afbfaa;transform:rotate(-15deg)}.art-caption{font-size:12px;color:var(--muted);margin-top:8px}.steps{padding:0;list-style:none;display:flex;gap:20px;margin-top:28px;font-size:12px;color:var(--muted)}.steps strong{display:block;color:var(--ink);font-size:14px;margin-bottom:5px}.steps span{color:var(--orange);font-weight:800}
+    .card{align-self:start;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 14px 40px #49364a08}h2{font-size:25px;margin:0 0 7px;letter-spacing:-.03em}.small{font-size:13px;color:var(--muted);margin:0 0 20px}.notice{background:#f1ebf5;color:#59456d;border-radius:12px;padding:12px 15px;font-size:13px;margin-bottom:18px}.notice:empty{display:none}label.field{display:block;font-size:13px;font-weight:650;margin:17px 0 6px}input,select{width:100%;font:inherit;color:var(--ink);border:1px solid #d9d0dc;background:#fff;border-radius:10px;padding:11px 12px}input:focus,select:focus{outline:3px solid #d9c8e6;border-color:var(--purple)}.check{display:flex;align-items:flex-start;gap:10px;font-size:12px;color:var(--muted);margin:20px 0}.check input{width:17px;min-width:17px;height:17px;margin-top:3px;accent-color:var(--purple)}button{width:100%;border:0;border-radius:12px;padding:14px 18px;background:var(--purple);color:white;font:700 15px system-ui;cursor:pointer}button:hover{background:#5f427e}button:disabled{opacity:.55;cursor:default}.fine{font-size:11px;color:var(--muted);margin:13px 0 0}.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}#result{font-size:14px;padding-top:16px}#result:empty{display:none}footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:12px;color:var(--muted)}.footer-row{display:flex;justify-content:space-between;gap:20px}details{font-size:12px;margin-top:20px;color:var(--muted)}summary{cursor:pointer;color:var(--ink);font-weight:600}
+    @media(max-width:800px){main{grid-template-columns:1fr;gap:30px;padding:35px 0}.art{height:125px}.card{padding:24px}.lead{max-width:none}header{padding:20px 0}.steps{gap:16px}.footer-row{display:block}h1{max-width:550px}}
+    @media(prefers-reduced-motion:no-preference){button{transition:background .2s}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand">UFMA <span>PROGEP · Qualidade de Vida</span></div><div class="topnote">Janeiro Branco<br>Um convite ao cuidado</div></header>
+  <main>
+    <section aria-labelledby="title"><div class="eyebrow">Desafio Janeiro Branco</div><h1 id="title">21 dias.<br>Pequenos gestos.<br><em>Mais cuidado.</em></h1>
+      <p class="lead">Um tempo para olhar para si, fortalecer vínculos e abrir espaço para o bem-estar no dia a dia.</p>
+      <p class="lead">Durante 21 dias, você receberá por e-mail propostas simples de cuidado, reflexão e fortalecimento das relações interpessoais.</p>
+      <span class="pill" id="dates">Período da campanha a definir</span>
+      <div class="art" aria-hidden="true"><div class="sun"></div><div class="arch"></div><div class="leaf"></div></div>
+      <div class="art-caption">Cada gesto pode ser um começo.</div>
+      <ol class="steps"><li><strong><span>01</span> Inscreva-se</strong>Informe seus dados.</li><li><strong><span>02</span> Confirme</strong>Confira seu e-mail.</li><li><strong><span>03</span> Participe</strong>Cuide de si, no seu ritmo.</li></ol>
+    </section>
+    <section class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Quero participar</h2><p class="small" id="form-description">Receba o desafio do dia diretamente no seu e-mail.</p>
+      <div class="notice" id="notice" role="status"></div>
+      <form id="signup">
+        <label class="field" for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" minlength="2" maxlength="120" required>
+        <label class="field" for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label class="field" for="vinculo">Vínculo com a UFMA</label><select id="vinculo" name="vinculo" required><option value="">Selecione</option><option>Técnico-administrativo</option><option>Docente</option><option>Aposentado(a)</option><option>Outro</option></select>
+        <div class="hp" aria-hidden="true"><label for="website">Deixe em branco</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input id="aceite" type="checkbox" required><span>Quero participar do desafio e autorizo o uso do meu nome e e-mail para receber as mensagens desta campanha. Posso cancelar o recebimento a qualquer momento.</span></label>
+        <button id="submit" type="submit">Quero receber os desafios</button>
+        <p class="fine">Entrou depois do início? Você acompanhará o desafio do dia e os seguintes até o encerramento da campanha.</p>
+      </form>
+      <button id="action-button" type="button" hidden></button>
+      <div id="result" role="status" aria-live="polite"></div>
+      <details><summary>Como meus dados serão utilizados?</summary><p>A equipe de Qualidade de Vida utilizará nome, e-mail e vínculo para organizar esta ação e enviar suas mensagens. A lista de inscritos não é pública. Os dados não serão usados para avaliar sua saúde ou para incluir você automaticamente em outras campanhas.</p><p>Você pode cancelar o recebimento pelo link disponível nos e-mails. Para dúvidas ou solicitações sobre seus dados, procure a equipe pelo contato informado abaixo.</p></details>
+    </section>
+  </main>
+  <footer><div class="footer-row"><span>Divisão de Qualidade de Vida · DIDECAS / PROGEP / UFMA</span><span id="contact">Contato da organização a definir</span></div></footer>
+</div>
+<script id="server-data" type="application/json"><?!= boot ?></script>
+<script>
+  let boot={inicio:'',contato:'',aberto:false,action:'',token:''};
+  try{boot=JSON.parse(document.getElementById('server-data').textContent)}catch(e){}
+  const byId=id=>document.getElementById(id);
+  const live=typeof google!=='undefined'&&google.script&&google.script.run;
+  const notice=byId('notice'), form=byId('signup'), button=byId('submit'), result=byId('result');
+  if(boot.inicio){const first=new Date(boot.inicio+'T12:00:00Z');const end=new Date(first);end.setUTCDate(end.getUTCDate()+20);const fmt=d=>d.toLocaleDateString('pt-BR',{timeZone:'America/Fortaleza'});byId('dates').textContent=fmt(first)+' a '+fmt(end)}
+  if(boot.contato){const a=document.createElement('a');a.href='mailto:'+boot.contato;a.textContent=boot.contato;byId('contact').replaceChildren(a)}
+  if(!live){notice.textContent='Prévia visual: este arquivo não registra inscrições nem envia e-mails.'}
+  else if(!boot.aberto){notice.textContent='As inscrições estão fechadas neste momento.';button.disabled=true}
+  function failure(error){result.textContent=error.message||'Não foi possível concluir. Tente novamente.';button.disabled=live&&!boot.aberto;byId('action-button').disabled=false}
+  form.addEventListener('submit',e=>{e.preventDefault();if(!live){result.textContent='Esta é uma prévia. A inscrição funcionará após a instalação e ativação da campanha.';return}button.disabled=true;result.textContent='Enviando sua solicitação…';google.script.run.withSuccessHandler(r=>{result.textContent=r.message;form.reset();button.disabled=false}).withFailureHandler(failure).inscrever({nome:byId('nome').value,email:byId('email').value,vinculo:byId('vinculo').value,aceite:byId('aceite').checked,website:byId('website').value})});
+  if(live&&['confirmar','cancelar'].includes(boot.action)){
+    form.hidden=true;notice.textContent='';const b=byId('action-button');b.hidden=false;
+    const confirm=boot.action==='confirmar';byId('form-title').textContent=confirm?'Confirme sua participação':'Cancelar recebimento';byId('form-description').textContent=confirm?'Clique abaixo para concluir sua inscrição.':'Clique abaixo para deixar de receber os próximos desafios.';b.textContent=confirm?'Confirmar participação':'Cancelar recebimento';
+    b.addEventListener('click',()=>{b.disabled=true;const runner=google.script.run.withSuccessHandler(r=>{result.textContent=r.message;b.hidden=true}).withFailureHandler(failure);if(confirm)runner.confirmar(boot.token);else runner.cancelar(boot.token)})
+  }
+</script>
+</body>
+</html>
